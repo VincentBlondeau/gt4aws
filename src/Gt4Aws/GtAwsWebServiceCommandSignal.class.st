@@ -75,12 +75,12 @@ GtAwsWebServiceCommandSignal >> gtViewCommandStringFor: aView [
 { #category : #initialization }
 GtAwsWebServiceCommandSignal >> initializeFromTimestamp: aDateAndTime andData: dataParts [ 
 
-	self basicTimestamp: aDateAndTime.
+	self timestamp: aDateAndTime.
 	executableName := dataParts third.
 	arguments := self class compiler 
 		evaluate: dataParts fourth.
 	
-	self basicProcessId: dataParts fifth
+	self processId: dataParts fifth
 ]
 
 { #category : #testing }
